@@ -44,6 +44,13 @@ Pipe the output of `terraform plan` into `landscape` to reformat the output.
 ```bash
 terraform plan ... | landscape
 ```
+## Usage
+
+For cleaner output in terminals and CI logs, disable color codes:
+
+```bash
+terraform plan -no-color ... | landscape
+```
 
 ## Docker
 
